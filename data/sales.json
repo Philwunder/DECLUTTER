@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T16:32:50.592040+00:00",
+  "updatedAt": "2026-11-30T17:32:42.352436+00:00",
   "recordCount": 103,
-  "soldCount": 15,
+  "soldCount": 16,
   "excludedCount": 2,
-  "revenue": 594.93,
-  "minimumTotal": 3334.93,
-  "bestCaseTotal": 6953.93,
+  "revenue": 609.93,
+  "minimumTotal": 3339.93,
+  "bestCaseTotal": 6939.93,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -1210,14 +1210,14 @@
     {
       "id": "4126fd5d-7856-8019-ac27-ef1925dc814a",
       "name": "Küchemaschine",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Family"
       ],
-      "profit": null,
+      "profit": 15,
       "minimum": 10,
       "bestCase": 29,
-      "soldDate": null,
+      "soldDate": "2026-11-30",
       "link": "https://www.kleinanzeigen.de/s-anzeige/moulinex-ovatio-3-kuechenmaschine-mit-standmixer/3563638538-176-1954"
     },
     {
