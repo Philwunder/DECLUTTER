@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T09:25:03.565114+00:00",
+  "updatedAt": "2026-12-03T11:57:23.190412+00:00",
   "recordCount": 103,
-  "soldCount": 16,
+  "soldCount": 18,
   "excludedCount": 2,
-  "revenue": 609.93,
-  "minimumTotal": 3339.93,
-  "bestCaseTotal": 6939.93,
+  "revenue": 633.73,
+  "minimumTotal": 3353.73,
+  "bestCaseTotal": 6933.73,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -376,14 +376,14 @@
     {
       "id": "4136fd5d-7856-80d3-99c5-c2677505d627",
       "name": "Pokémonkarte - Machomei",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Philipp"
       ],
-      "profit": null,
+      "profit": 10,
       "minimum": 5,
       "bestCase": 10,
-      "soldDate": null,
+      "soldDate": "2026-12-02",
       "link": "https://www.kleinanzeigen.de/s-anzeige/pok-mon-machomei-holo-8-102-1-edition-base-set-1999/3567031666-234-1954"
     },
     {
@@ -402,14 +402,14 @@
     {
       "id": "4136fd5d-7856-808e-b7b5-ee9873c5af3f",
       "name": "Pokémonkarte - Magneton",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Philipp"
       ],
-      "profit": null,
+      "profit": 13.8,
       "minimum": 5,
       "bestCase": 20,
-      "soldDate": null,
+      "soldDate": "2026-12-02",
       "link": "https://www.kleinanzeigen.de/s-anzeige/pok-mon-magneton-holo-9-102-base-set-1999-deutsch/3567028203-234-1954"
     },
     {
