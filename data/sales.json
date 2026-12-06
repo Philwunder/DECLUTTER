@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T14:30:32.099899+00:00",
+  "updatedAt": "2026-12-06T15:18:45.674939+00:00",
   "recordCount": 103,
-  "soldCount": 18,
+  "soldCount": 20,
   "excludedCount": 2,
-  "revenue": 633.73,
-  "minimumTotal": 3353.73,
-  "bestCaseTotal": 6933.73,
+  "revenue": 813.73,
+  "minimumTotal": 3423.73,
+  "bestCaseTotal": 6863.73,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -441,14 +441,14 @@
     {
       "id": "4136fd5d-7856-80af-af5a-f6c555a473bf",
       "name": "Schweizer Bürowerkzeug",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Philipp"
       ],
-      "profit": null,
+      "profit": 50,
       "minimum": 35,
       "bestCase": 60,
-      "soldDate": null,
+      "soldDate": "2026-12-06",
       "link": "https://www.kleinanzeigen.de/s-anzeige/wenger-swiss-business-tool-schweizer-multifunktionswerkzeug/3566299265-234-1954"
     },
     {
@@ -1119,14 +1119,14 @@
     {
       "id": "4126fd5d-7856-8072-b856-d5a99edfa581",
       "name": "Stuhl - Stokke Move, Blau",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Family"
       ],
-      "profit": null,
+      "profit": 130,
       "minimum": 75,
       "bestCase": 190,
-      "soldDate": null,
+      "soldDate": "2026-12-06",
       "link": "https://www.kleinanzeigen.de/s-anzeige/original-stokke-move-ergonomischer-stehhocker-buche-blau/3564603614-93-1954"
     },
     {
