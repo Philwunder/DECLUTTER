@@ -1,13 +1,26 @@
 {
-  "updatedAt": "2026-12-12T09:43:58.176668+00:00",
-  "recordCount": 103,
-  "soldCount": 20,
+  "updatedAt": "2026-12-12T10:46:15.078097+00:00",
+  "recordCount": 104,
+  "soldCount": 21,
   "excludedCount": 2,
-  "revenue": 813.73,
-  "minimumTotal": 3423.73,
-  "bestCaseTotal": 6863.73,
+  "revenue": 828.73,
+  "minimumTotal": 3438.73,
+  "bestCaseTotal": 6868.73,
   "missingEstimateCount": 0,
   "items": [
+    {
+      "id": "4346fd5d-7856-802a-8ee7-e66a5a895873",
+      "name": "Schachbrett, 43 cm",
+      "status": "Sold",
+      "owners": [
+        "Family"
+      ],
+      "profit": 15,
+      "minimum": 5,
+      "bestCase": 15,
+      "soldDate": "2026-12-11",
+      "link": "https://www.kleinanzeigen.de/s-anzeige/brettspiele-sammlung-schach-monopoly-scrabble-vintage/3565679004-23-1954"
+    },
     {
       "id": "41c6fd5d-7856-8090-820d-e0170ec2dc24",
       "name": "Nintendo Wii Spiel - Smash Bros. Brawl",
@@ -579,7 +592,7 @@
       ],
       "profit": null,
       "minimum": 20,
-      "bestCase": 75,
+      "bestCase": 65,
       "soldDate": null,
       "link": "https://www.kleinanzeigen.de/s-anzeige/brettspiele-sammlung-schach-monopoly-scrabble-vintage/3565679004-23-1954"
     },
