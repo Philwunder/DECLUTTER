@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T16:36:38.340025+00:00",
+  "updatedAt": "2026-12-12T17:37:59.081193+00:00",
   "recordCount": 104,
-  "soldCount": 21,
+  "soldCount": 22,
   "excludedCount": 2,
-  "revenue": 828.73,
-  "minimumTotal": 3438.73,
-  "bestCaseTotal": 6868.73,
+  "revenue": 948.73,
+  "minimumTotal": 3508.73,
+  "bestCaseTotal": 6838.73,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -1041,14 +1041,14 @@
     {
       "id": "4126fd5d-7856-8001-9dad-f2379bc4ac53",
       "name": "Aktivlautsprecher, 2x",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Philipp"
       ],
-      "profit": null,
+      "profit": 120,
       "minimum": 50,
       "bestCase": 150,
-      "soldDate": null,
+      "soldDate": "2026-12-12",
       "link": "https://www.kleinanzeigen.de/s-anzeige/2x-krk-rokit-5-rp5-g1-aktive-studiomonitore-lautsprecher-paar/3563632372-172-1954"
     },
     {
