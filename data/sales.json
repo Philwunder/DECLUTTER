@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T03:38:20.512818+00:00",
+  "updatedAt": "2026-12-16T14:55:28.431403+00:00",
   "recordCount": 104,
-  "soldCount": 22,
+  "soldCount": 23,
   "excludedCount": 2,
-  "revenue": 948.73,
-  "minimumTotal": 3508.73,
-  "bestCaseTotal": 6838.73,
+  "revenue": 965.93,
+  "minimumTotal": 3520.93,
+  "bestCaseTotal": 6835.93,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -311,14 +311,14 @@
     {
       "id": "4136fd5d-7856-8085-8273-d7d9cb30e7e1",
       "name": "Fossil Kette mit Anhänger",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Philipp"
       ],
-      "profit": null,
+      "profit": 17.2,
       "minimum": 5,
       "bestCase": 20,
-      "soldDate": null,
+      "soldDate": "2026-12-16",
       "link": "https://www.kleinanzeigen.de/s-anzeige/fossil-herren-halskette-edelstahl-anhaenger-mit-lederband/3567111775-157-1954"
     },
     {
