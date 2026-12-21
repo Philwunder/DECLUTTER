@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T09:45:36.701011+00:00",
+  "updatedAt": "2026-12-21T19:30:06.447810+00:00",
   "recordCount": 104,
-  "soldCount": 23,
+  "soldCount": 24,
   "excludedCount": 2,
-  "revenue": 965.93,
-  "minimumTotal": 3520.93,
-  "bestCaseTotal": 6835.93,
+  "revenue": 975.93,
+  "minimumTotal": 3525.93,
+  "bestCaseTotal": 6827.93,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -214,7 +214,7 @@
       "minimum": 60,
       "bestCase": 100,
       "soldDate": null,
-      "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-holztruhe-sitztruhe-120-cm-landhausstil-massiv-stabil/3567841810-88-1954"
+      "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-holztruhe-sitztruhe-120-cm-landhausstil/3604951214-88-1954"
     },
     {
       "id": "4146fd5d-7856-80ff-8d1f-c073440113a1",
@@ -254,7 +254,7 @@
       "minimum": 70,
       "bestCase": 150,
       "soldDate": null,
-      "link": "https://www.kleinanzeigen.de/s-anzeige/vintage-chippendale-kommode-konsolentisch-aus-holz-schwarz/3567640276-88-1954"
+      "link": "https://www.kleinanzeigen.de/s-anzeige/vintage-chippendale-kommode-konsolentisch-aus-holz-schwarz/3604953645-88-1954"
     },
     {
       "id": "4146fd5d-7856-803c-a542-fb0909ef012a",
@@ -1179,7 +1179,7 @@
       "minimum": 10,
       "bestCase": 50,
       "soldDate": null,
-      "link": "https://www.kleinanzeigen.de/s-anzeige/glas-couchtisch-mit-4-ebenen-glas-metall/3564338081-88-1954"
+      "link": "https://www.kleinanzeigen.de/s-anzeige/couchtisch-glas-und-metall-4-ebenen-beistelltisch/3604948306-88-1954"
     },
     {
       "id": "4126fd5d-7856-809c-b5e4-e18b0284d637",
@@ -1236,14 +1236,14 @@
     {
       "id": "4126fd5d-7856-8087-8109-fc1c5bff527b",
       "name": "Friteuse",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Family"
       ],
-      "profit": null,
+      "profit": 10,
       "minimum": 5,
       "bestCase": 18,
-      "soldDate": null,
+      "soldDate": "2026-12-20",
       "link": "https://www.kleinanzeigen.de/s-anzeige/moulinex-fritteuse-mit-frittierkorb-elektrische-oel-fritteuse/3563637622-176-1954"
     },
     {
