@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T15:45:20.760905+00:00",
+  "updatedAt": "2026-12-22T21:04:26.974069+00:00",
   "recordCount": 104,
-  "soldCount": 24,
+  "soldCount": 25,
   "excludedCount": 2,
-  "revenue": 975.93,
-  "minimumTotal": 3525.93,
-  "bestCaseTotal": 6827.93,
+  "revenue": 985.93,
+  "minimumTotal": 3530.93,
+  "bestCaseTotal": 6819.93,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -402,14 +402,14 @@
     {
       "id": "4136fd5d-7856-8074-b270-ec7393fc4664",
       "name": "Pokémonkarte - Nockchan",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Philipp"
       ],
-      "profit": null,
+      "profit": 10,
       "minimum": 5,
       "bestCase": 18,
-      "soldDate": null,
+      "soldDate": "2026-12-22",
       "link": "https://www.kleinanzeigen.de/s-anzeige/pok-mon-nockchan-holo-7-102-base-set-1999-deutsch/3567029867-234-1954"
     },
     {
