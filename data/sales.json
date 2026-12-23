@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T07:19:45.936850+00:00",
+  "updatedAt": "2026-12-23T14:58:50.239621+00:00",
   "recordCount": 104,
   "soldCount": 25,
-  "excludedCount": 2,
+  "excludedCount": 3,
   "revenue": 985.93,
-  "minimumTotal": 3530.93,
-  "bestCaseTotal": 6819.93,
+  "minimumTotal": 3495.93,
+  "bestCaseTotal": 6789.93,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -211,7 +211,7 @@
         "Family"
       ],
       "profit": null,
-      "minimum": 60,
+      "minimum": 50,
       "bestCase": 100,
       "soldDate": null,
       "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-holztruhe-sitztruhe-120-cm-landhausstil/3604951214-88-1954"
@@ -251,7 +251,7 @@
         "Family"
       ],
       "profit": null,
-      "minimum": 70,
+      "minimum": 50,
       "bestCase": 150,
       "soldDate": null,
       "link": "https://www.kleinanzeigen.de/s-anzeige/vintage-chippendale-kommode-konsolentisch-aus-holz-schwarz/3604953645-88-1954"
@@ -1106,7 +1106,7 @@
     {
       "id": "4126fd5d-7856-80a3-be8a-ec6fe9b5e193",
       "name": "Katzenspielzeug",
-      "status": "Online for Sale",
+      "status": "Given Away",
       "owners": [
         "Eva"
       ],
