@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T06:52:08.968242+00:00",
+  "updatedAt": "2026-12-30T10:03:32.009140+00:00",
   "recordCount": 104,
-  "soldCount": 25,
+  "soldCount": 26,
   "excludedCount": 3,
-  "revenue": 985.93,
-  "minimumTotal": 3495.93,
-  "bestCaseTotal": 6789.93,
+  "revenue": 1054.93,
+  "minimumTotal": 3514.93,
+  "bestCaseTotal": 6758.93,
   "missingEstimateCount": 0,
   "items": [
     {
@@ -206,14 +206,14 @@
     {
       "id": "4146fd5d-7856-8005-a67b-deaf3dfebeeb",
       "name": "Holztruhe / Sitzbank",
-      "status": "Online for Sale",
+      "status": "Sold",
       "owners": [
         "Family"
       ],
-      "profit": null,
+      "profit": 69,
       "minimum": 50,
       "bestCase": 100,
-      "soldDate": null,
+      "soldDate": "2026-12-30",
       "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-holztruhe-sitztruhe-120-cm-landhausstil/3604951214-88-1954"
     },
     {
